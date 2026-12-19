@@ -14,8 +14,22 @@ The film comes first
 The offer on the page
   A free 100% natural wool pillow with every order over 2,000 MAD, in three
   places: a stamp under the hero facts, a stamp in the order column beside the
-  form, and one line under the two product cards. Typographic only, no pillow
+  form, and one line under the three product cards. Typographic only, no pillow
   photo. If the threshold or the wording changes, edit those three blocks.
+
+Three product lines
+  1. Wool mattresses (فراش الصوف الطبيعي)
+  2. Wool clothing in a timeless design (ملابس صوف بتصميم الزمن الجميل)
+  3. Natural leather cushions (مخدات من الجلد الطبيعي)
+  Wool stays the heart of the brand; the leather is presented as the same idea
+  of honest natural materials. The leather card has no photo yet: it is a marked
+  placeholder block (PHOTO SLOT 11). No price, size list or tanning claim is
+  made for it — sizes and details are settled on WhatsApp.
+
+Filling claim
+  Stated in three places (hero facts, mattress card, benefits card): 100% pure
+  natural wool filling, no foam, no synthetic filling, in Arabic, English and
+  French. Confirmed by him; edit the three places together if it ever changes.
 
 Order flow — one path only
   Every order button on the page (header, product cards, floating button)
@@ -40,9 +54,11 @@ Look and feel
   photos matted like prints, hand-loomed cloth texture on the dark bands.
 
 Still to fill
-  1. Photos — search "PHOTO SLOT" in index.html: 10 marked <img> tags
-     (hero panorama, 3 gallery, 2 product cards, 3 Morocco tiles, 1 ambience).
-     Swap the src; nothing else changes.
+  1. Photos — search "PHOTO SLOT" in index.html: 11 marked slots
+     (hero panorama, 3 gallery, 2 product cards, 3 Morocco tiles, 1 ambience,
+     and the leather card, which is a placeholder block rather than an <img>).
+     Swap the src, or paste the image block given in the comment; nothing else
+     changes.
   2. The film — video/ad.mp4, still img/video-poster.jpg.
 
 No prices, no warranty, no delivery times, no certifications are claimed.
