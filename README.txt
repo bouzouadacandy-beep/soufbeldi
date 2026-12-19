@@ -14,17 +14,21 @@ The film comes first
 The offer on the page
   A free 100% natural wool pillow with every order over 2,000 MAD, in three
   places: a stamp under the hero facts, a stamp in the order column beside the
-  form, and one line under the three product cards. Typographic only, no pillow
+  form, and one line under the five product cards. Typographic only, no pillow
   photo. If the threshold or the wording changes, edit those three blocks.
 
-Three product lines
+Five product lines
   1. Wool mattresses (فراش الصوف الطبيعي)
   2. Wool clothing in a timeless design (ملابس صوف بتصميم الزمن الجميل)
-  3. Natural leather cushions (مخدات من الجلد الطبيعي)
-  Wool stays the heart of the brand; the leather is presented as the same idea
-  of honest natural materials. The leather card has no photo yet: it is a marked
-  placeholder block (PHOTO SLOT 11). No price, size list or tanning claim is
-  made for it — sizes and details are settled on WhatsApp.
+  3. Wool blankets (بطانيات صوفية)
+  4. Wool rugs (سجادات صوفية)
+  5. Natural leather cushions (مخدات من الجلد الطبيعي)
+  Wool stays the heart of the brand — four of the five lines are wool — and the
+  leather is presented as the same idea of honest natural materials. Three cards
+  have no photo yet: blankets (PHOTO SLOT 12), rugs (PHOTO SLOT 13) and leather
+  (PHOTO SLOT 11) are marked placeholder blocks. No price, size list, knot count,
+  region of origin or tanning claim is made for any of them — sizes, patterns,
+  colours and details are settled on WhatsApp.
 
 Filling claim
   Stated in three places (hero facts, mattress card, benefits card): 100% pure
@@ -54,9 +58,10 @@ Look and feel
   photos matted like prints, hand-loomed cloth texture on the dark bands.
 
 Still to fill
-  1. Photos — search "PHOTO SLOT" in index.html: 11 marked slots
+  1. Photos — search "PHOTO SLOT" in index.html: 13 marked slots
      (hero panorama, 3 gallery, 2 product cards, 3 Morocco tiles, 1 ambience,
-     and the leather card, which is a placeholder block rather than an <img>).
+     and the blankets, rugs and leather cards, which are placeholder blocks
+     rather than <img> tags).
      Swap the src, or paste the image block given in the comment; nothing else
      changes.
   2. The film — video/ad.mp4, still img/video-poster.jpg.

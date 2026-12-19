@@ -446,8 +446,11 @@
   .offer-note::before{content:"";flex:0 0 auto;width:17px;height:17px;margin-top:3px;background-image:var(--star);background-repeat:no-repeat;background-size:contain;opacity:.75}
   body[data-lang="en"] .offer-note,body[data-lang="fr"] .offer-note{font-family:"Lora",Georgia,serif;font-size:14px}
   @media(max-width:900px){.offer-stamp{transform:none;max-width:none;width:100%}}
-  /* --- three product lines --- */
-  .lines{grid-template-columns:repeat(3,1fr);gap:16px}
+  /* --- five product lines --- */
+  .lines{grid-template-columns:repeat(6,1fr);gap:16px}
+  .line{grid-column:span 2}
+  .line:nth-child(4),.line:nth-child(5){grid-column:span 3}
+  .line:nth-child(4) .line-media,.line:nth-child(5) .line-media{aspect-ratio:16/9}
   .line-media{aspect-ratio:4/3}
   .line-body{padding:20px 18px 22px}
   .line-body h3{font-size:20px}
@@ -456,8 +459,8 @@
     background-color:var(--sand)}
   .slot-empty .slot-mark{width:32px;height:32px;background-image:var(--star);background-repeat:no-repeat;background-size:contain;opacity:.45}
   .slot-empty .slot-label{font-size:11.5px;letter-spacing:.4px;color:var(--muted)}
-  @media(max-width:980px){.lines{grid-template-columns:1fr 1fr}}
-  @media(max-width:680px){.lines{grid-template-columns:1fr}.line-media{aspect-ratio:16/10}}
+  @media(max-width:980px){.lines{grid-template-columns:1fr 1fr}.line,.line:nth-child(4),.line:nth-child(5){grid-column:auto}.line:nth-child(4) .line-media,.line:nth-child(5) .line-media{aspect-ratio:4/3}}
+  @media(max-width:680px){.lines{grid-template-columns:1fr}.line,.line:nth-child(4),.line:nth-child(5){grid-column:auto}.line-media{aspect-ratio:16/10}}
   @media (prefers-reduced-motion: reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -513,9 +516,9 @@
           <span class="fr">Le sommeil et le vêtement en <em>laine naturelle</em></span>
         </h1>
         <p class="lead">
-          <span class="ar">كنخدمو مواد طبيعية بصنعة مغربية، فثلاثة خطوط: <b>فراش صوف</b> بجميع المقاسات، <b>ملابس صوف</b> بتصميم الزمن الجميل، و<b>مخدات من الجلد الطبيعي</b>. الصوف هو القلب، والجلد نفس الفكرة: مواد حقيقية، بلا حشوة صناعية.</span>
-          <span class="en">We work natural materials with Moroccan craft, in three lines: <b>wool mattresses</b> in all sizes, <b>wool clothing</b> in a timeless design, and <b>natural leather cushions</b>. Wool is the heart; the leather follows the same idea: honest materials, no synthetic filling.</span>
-          <span class="fr">Nous travaillons des matières naturelles avec un savoir-faire marocain, en trois lignes : des <b>matelas en laine</b> dans toutes les tailles, des <b>vêtements en laine</b> au design intemporel, et des <b>coussins en cuir naturel</b>. La laine reste le cœur ; le cuir suit la même idée : des matières honnêtes, sans garnissage synthétique.</span>
+          <span class="ar">كنخدمو مواد طبيعية بصنعة مغربية، فخمسة خطوط: <b>فراش صوف</b> بجميع المقاسات، <b>ملابس صوف</b> بتصميم الزمن الجميل، <b>بطانيات صوفية</b>، <b>سجادات صوفية</b>، و<b>مخدات من الجلد الطبيعي</b>. الصوف هو القلب، والجلد نفس الفكرة: مواد حقيقية، بلا حشوة صناعية.</span>
+          <span class="en">We work natural materials with Moroccan craft, in five lines: <b>wool mattresses</b> in all sizes, <b>wool clothing</b> in a timeless design, <b>wool blankets</b>, <b>wool rugs</b>, and <b>natural leather cushions</b>. Wool is the heart; the leather follows the same idea: honest materials, no synthetic filling.</span>
+          <span class="fr">Nous travaillons des matières naturelles avec un savoir-faire marocain, en cinq lignes : des <b>matelas en laine</b> dans toutes les tailles, des <b>vêtements en laine</b> au design intemporel, des <b>couvertures en laine</b>, des <b>tapis en laine</b>, et des <b>coussins en cuir naturel</b>. La laine reste le cœur ; le cuir suit la même idée : des matières honnêtes, sans garnissage synthétique.</span>
         </p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="#order">
@@ -598,14 +601,14 @@
       <div class="sec-head">
         <span class="kicker"><span class="ar">المنتوجات</span><span class="en">Products</span><span class="fr">Produits</span></span>
         <h2>
-          <span class="ar">تلاتة خطوط، نفس الفكرة</span>
-          <span class="en">Three lines, one idea</span>
-          <span class="fr">Trois lignes, une même idée</span>
+          <span class="ar">خمسة خطوط، نفس الفكرة</span>
+          <span class="en">Five lines, one idea</span>
+          <span class="fr">Cinq lignes, une même idée</span>
         </h2>
         <p>
-          <span class="ar">نفس الروح: مواد طبيعية، صنعة مغربية، وبلا حشوة صناعية. الصوف هو القلب، والجلد كيجي من نفس الفكرة.</span>
-          <span class="en">The same spirit: natural materials, Moroccan craft, no synthetic filling. Wool is the heart; the leather comes from the same idea.</span>
-          <span class="fr">Le même esprit : des matières naturelles, un savoir-faire marocain, sans garnissage synthétique. La laine est le cœur ; le cuir vient de la même idée.</span>
+          <span class="ar">نفس الروح: مواد طبيعية، صنعة مغربية، وبلا حشوة صناعية. الصوف هو القلب: فراش، ملابس، بطانيات وسجادات، والجلد كيجي من نفس الفكرة.</span>
+          <span class="en">The same spirit: natural materials, Moroccan craft, no synthetic filling. Wool is the heart: mattresses, clothing, blankets and rugs; the leather comes from the same idea.</span>
+          <span class="fr">Le même esprit : des matières naturelles, un savoir-faire marocain, sans garnissage synthétique. La laine est le cœur : matelas, vêtements, couvertures et tapis ; le cuir vient de la même idée.</span>
         </p>
       </div>
 
@@ -660,13 +663,73 @@
 
         <article class="line">
           <div class="line-media slot-empty">
+            <!-- PHOTO SLOT 12: his own photo of the wool blankets.
+                 Replace this whole block with:
+                 <div class="line-media">
+                   <img src="img/blankets.jpg" alt="بطانيات صوفية">
+                   <span class="line-badge"><span class="ar">الخط 3</span><span class="en">Line 3</span><span class="fr">Ligne 3</span></span>
+                 </div> -->
+            <span class="line-badge"><span class="ar">الخط 3</span><span class="en">Line 3</span><span class="fr">Ligne 3</span></span>
+            <span class="slot-mark" aria-hidden="true"></span>
+            <span class="slot-label"><span class="ar">مكان الصورة</span><span class="en">Photo slot</span><span class="fr">Emplacement photo</span></span>
+          </div>
+          <div class="line-body">
+            <h3><span class="ar">بطانيات صوفية</span><span class="en">Wool blankets</span><span class="fr">Couvertures en laine</span></h3>
+            <p>
+              <span class="ar">بطانيات من صوف طبيعي، صنعة مغربية، بلا حشوة صناعية. المقاسات والألوان كنحددوهم معاك فالواتساب.</span>
+              <span class="en">Blankets in natural wool, Moroccan craft, no synthetic filling. Sizes and colours, we settle them with you on WhatsApp.</span>
+              <span class="fr">Des couvertures en laine naturelle, un savoir-faire marocain, sans garnissage synthétique. Les tailles et les couleurs, nous les fixons avec vous sur WhatsApp.</span>
+            </p>
+            <ul class="line-points">
+              <li><span class="ar">صوف طبيعي</span><span class="en">Natural wool</span><span class="fr">Laine naturelle</span></li>
+              <li><span class="ar">صنعة مغربية</span><span class="en">Moroccan craft</span><span class="fr">Savoir-faire marocain</span></li>
+              <li><span class="ar">مقاسات وألوان على الطلب</span><span class="en">Sizes and colours on request</span><span class="fr">Tailles et couleurs sur demande</span></li>
+            </ul>
+            <a class="btn btn-primary btn-sm" href="#order">
+              <span class="ar">طلب بطانيات</span><span class="en">Request blankets</span><span class="fr">Demander des couvertures</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="line">
+          <div class="line-media slot-empty">
+            <!-- PHOTO SLOT 13: his own photo of the wool rugs.
+                 Replace this whole block with:
+                 <div class="line-media">
+                   <img src="img/rugs.jpg" alt="سجادات صوفية">
+                   <span class="line-badge"><span class="ar">الخط 4</span><span class="en">Line 4</span><span class="fr">Ligne 4</span></span>
+                 </div> -->
+            <span class="line-badge"><span class="ar">الخط 4</span><span class="en">Line 4</span><span class="fr">Ligne 4</span></span>
+            <span class="slot-mark" aria-hidden="true"></span>
+            <span class="slot-label"><span class="ar">مكان الصورة</span><span class="en">Photo slot</span><span class="fr">Emplacement photo</span></span>
+          </div>
+          <div class="line-body">
+            <h3><span class="ar">سجادات صوفية</span><span class="en">Wool rugs</span><span class="fr">Tapis en laine</span></h3>
+            <p>
+              <span class="ar">سجادات من صوف طبيعي، صنعة مغربية. المقاسات والنقشة والتفاصيل كنحددوهم معاك فالواتساب.</span>
+              <span class="en">Rugs in natural wool, Moroccan craft. Sizes, pattern and details, we settle them with you on WhatsApp.</span>
+              <span class="fr">Des tapis en laine naturelle, un savoir-faire marocain. Les tailles, le motif et les détails, nous les fixons avec vous sur WhatsApp.</span>
+            </p>
+            <ul class="line-points">
+              <li><span class="ar">صوف طبيعي</span><span class="en">Natural wool</span><span class="fr">Laine naturelle</span></li>
+              <li><span class="ar">صنعة مغربية</span><span class="en">Moroccan craft</span><span class="fr">Savoir-faire marocain</span></li>
+              <li><span class="ar">التفاصيل والمقاسات على الواتساب</span><span class="en">Details and sizes on WhatsApp</span><span class="fr">Détails et tailles sur WhatsApp</span></li>
+            </ul>
+            <a class="btn btn-primary btn-sm" href="#order">
+              <span class="ar">طلب سجادة</span><span class="en">Request a rug</span><span class="fr">Demander un tapis</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="line">
+          <div class="line-media slot-empty">
             <!-- PHOTO SLOT 11: his own photo of the natural leather cushions.
                  Replace this whole block with:
                  <div class="line-media">
                    <img src="img/leather.jpg" alt="مخدات من الجلد الطبيعي">
-                   <span class="line-badge"><span class="ar">الخط 3</span><span class="en">Line 3</span><span class="fr">Ligne 3</span></span>
+                   <span class="line-badge"><span class="ar">الخط 5</span><span class="en">Line 5</span><span class="fr">Ligne 5</span></span>
                  </div> -->
-            <span class="line-badge"><span class="ar">الخط 3</span><span class="en">Line 3</span><span class="fr">Ligne 3</span></span>
+            <span class="line-badge"><span class="ar">الخط 5</span><span class="en">Line 5</span><span class="fr">Ligne 5</span></span>
             <span class="slot-mark" aria-hidden="true"></span>
             <span class="slot-label"><span class="ar">مكان الصورة</span><span class="en">Photo slot</span><span class="fr">Emplacement photo</span></span>
           </div>
@@ -992,6 +1055,21 @@
           <span><span class="ar">مقاس خاص</span><span class="en">Custom</span><span class="fr">Sur mesure</span></span>
         </div>
       </div>
+
+      <div class="cloth-line">
+        <div>
+          <h3><span class="ar">البطانيات والسجادات</span><span class="en">Blankets and rugs</span><span class="fr">Couvertures et tapis</span></h3>
+          <p>
+            <span class="ar">المقاسات والألوان والنقشة كنحددوهم معاك فالواتساب، على حساب اللي بغيتي.</span>
+            <span class="en">Sizes, colours and patterns are agreed with you on WhatsApp, depending on what you want.</span>
+            <span class="fr">Les tailles, les couleurs et les motifs se fixent avec vous sur WhatsApp, selon ce que vous souhaitez.</span>
+          </p>
+        </div>
+        <div class="chips">
+          <span><span class="ar">بطانيات</span><span class="en">Blankets</span><span class="fr">Couvertures</span></span>
+          <span><span class="ar">سجادات</span><span class="en">Rugs</span><span class="fr">Tapis</span></span>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -1119,6 +1197,8 @@
               <option value="" data-ar="اختار المنتوج" data-en="Choose a product" data-fr="Choisir un produit"></option>
               <option value="mattress" data-ar="فراش صوف طبيعي" data-en="Natural wool mattress" data-fr="Matelas en laine"></option>
               <option value="clothing" data-ar="ملابس صوف" data-en="Wool clothing" data-fr="Vêtement en laine"></option>
+              <option value="blankets" data-ar="بطانيات صوفية" data-en="Wool blankets" data-fr="Couvertures en laine"></option>
+              <option value="rugs" data-ar="سجادات صوفية" data-en="Wool rugs" data-fr="Tapis en laine"></option>
               <option value="leather" data-ar="مخدات من الجلد الطبيعي" data-en="Natural leather cushions" data-fr="Coussins en cuir naturel"></option>
               <option value="more" data-ar="كتر من منتوج" data-en="More than one" data-fr="Plusieurs produits"></option>
             </select>
@@ -1133,15 +1213,21 @@
                 <option value="m-king" data-ar="كبيرة" data-en="King" data-fr="Grand format"></option>
                 <option value="m-custom" data-ar="مقاس خاص للفراش" data-en="Custom mattress size" data-fr="Matelas sur mesure"></option>
               </optgroup>
-              <optgroup label="مخدات الجلد" data-ar="مخدات الجلد" data-en="Leather cushions" data-fr="Coussins en cuir">
-                <option value="l-agree" data-ar="المقاس كنحددوه معاك فالواتساب" data-en="Size to agree on WhatsApp" data-fr="Taille à convenir sur WhatsApp"></option>
-              </optgroup>
               <optgroup label="الملابس" data-ar="الملابس" data-en="Clothing" data-fr="Vêtements">
                 <option value="c-s" data-ar="S" data-en="S" data-fr="S"></option>
                 <option value="c-m" data-ar="M" data-en="M" data-fr="M"></option>
                 <option value="c-l" data-ar="L" data-en="L" data-fr="L"></option>
                 <option value="c-xl" data-ar="XL" data-en="XL" data-fr="XL"></option>
                 <option value="c-custom" data-ar="مقاس خاص للملابس" data-en="Custom clothing size" data-fr="Vêtement sur mesure"></option>
+              </optgroup>
+              <optgroup label="البطانيات" data-ar="البطانيات" data-en="Blankets" data-fr="Couvertures">
+                <option value="b-agree" data-ar="المقاس واللون كنحددوهم فالواتساب" data-en="Size and colour to agree on WhatsApp" data-fr="Taille et couleur à convenir sur WhatsApp"></option>
+              </optgroup>
+              <optgroup label="السجادات" data-ar="السجادات" data-en="Rugs" data-fr="Tapis">
+                <option value="r-agree" data-ar="المقاس والنقشة كنحددوهم فالواتساب" data-en="Size and pattern to agree on WhatsApp" data-fr="Taille et motif à convenir sur WhatsApp"></option>
+              </optgroup>
+              <optgroup label="مخدات الجلد" data-ar="مخدات الجلد" data-en="Leather cushions" data-fr="Coussins en cuir">
+                <option value="l-agree" data-ar="المقاس كنحددوه معاك فالواتساب" data-en="Size to agree on WhatsApp" data-fr="Taille à convenir sur WhatsApp"></option>
               </optgroup>
             </select>
           </div>
